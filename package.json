@@ -1,0 +1,13 @@
+{
+  "name": "examify-backend",
+  "version": "1.0.0",
+  "description": "Root server manager for all microservices",
+  "scripts": {
+    "start": "concurrently \"npm run start --prefix server\" \"npm run start --prefix payment-server\" \"npm run start --prefix notification-server\" \"npm run start --prefix api-gateway\"",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix payment-server\" \"npm run start --prefix notification-server\" \"npm run dev --prefix api-gateway\"",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix payment-server && npm install --prefix notification-server && npm install --prefix api-gateway"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

@@ -1,0 +1,7 @@
+questionText_en,questionText_hi,optionA_en,optionA_hi,optionB_en,optionB_hi,optionC_en,optionC_hi,optionD_en,optionD_hi,correctAnswer,subject,topic,difficulty,marks,negativeMarks
+What is the SI unit of force?,बल की SI इकाई क्या है?,Newton,न्यूटन,Joule,जूल,Pascal,पास्कल,Watt,वाट,A,Physics,Mechanics,EASY,1,0.25
+What is the speed formula?,गति का सूत्र क्या है?,Distance/Time,दूरी/समय,Time/Distance,समय/दूरी,Mass*Velocity,द्रव्यमान*वेग,Velocity/Time,वेग/समय,A,Physics,Kinematics,EASY,1,0.25
+Which planet is called the Red Planet?,कौन सा ग्रह लाल ग्रह कहलाता है?,Earth,पृथ्वी,Mars,मंगल,Jupiter,बृहस्पति,Saturn,शनि,B,Science,Astronomy,EASY,1,0
+What is 10 + 15?,10 + 15 कितना होता है?,20,20,25,25,30,30,35,35,B,Mathematics,Arithmetic,EASY,1,0
+Who discovered gravity?,गुरुत्वाकर्षण की खोज किसने की?,Newton,न्यूटन,Einstein,आइंस्टीन,Galileo,गैलीलियो,Tesla,टेस्ला,A,Physics,Gravity,MEDIUM,1,0.25
+What is H2O?,H2O क्या है?,Hydrogen,हाइड्रोजन,Oxygen,ऑक्सीजन,Water,पानी,Salt,नमक,C,Chemistry,Chemical Basics,EASY,1,0
