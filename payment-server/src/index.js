@@ -54,7 +54,7 @@ app.get("/health", (req, res) => res.send("Payment server is healthy"));
 
 app.use("/api/payment", paymentRoutes);
 
-const PORT = process.env.PORT || 5001;
+const PORT = process.env.PAYMENT_SERVER_PORT || 5002;
 app.listen(PORT, () => {
     console.log(`Payment Server running on port ${PORT}`);
 });

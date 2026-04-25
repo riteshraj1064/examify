@@ -5,9 +5,11 @@
   "scripts": {
     "start": "concurrently \"npm run start --prefix server\" \"npm run start --prefix payment-server\" \"npm run start --prefix notification-server\" \"npm run start --prefix api-gateway\"",
     "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix payment-server\" \"npm run start --prefix notification-server\" \"npm run dev --prefix api-gateway\"",
-    "install:all": "npm install && npm install --prefix server && npm install --prefix payment-server && npm install --prefix notification-server && npm install --prefix api-gateway"
+    "install:all": "npm install && npm install --prefix server && npm install --prefix payment-server && npm install --prefix notification-server && npm install --prefix api-gateway && npm install --prefix admin-frontend && npm install --prefix Frontend"
   },
   "dependencies": {
-    "concurrently": "^8.2.2"
+    "@tailwindcss/postcss": "^4.2.4",
+    "concurrently": "^8.2.2",
+    "tailwindcss": "^4.2.4"
   }
 }

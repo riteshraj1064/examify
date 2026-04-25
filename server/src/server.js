@@ -25,7 +25,7 @@ seedNotificationTemplates();
 // Initialize Scheduled Jobs
 initCronJobs();
 
-const PORT = process.env.PORT || 5000;
+const PORT = process.env.MAIN_SERVER_PORT || 5000;
 
 const httpServer = http.createServer(app);
 
