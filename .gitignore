@@ -3,3 +3,4 @@ node_modules/
 Frontend/
 admin-frontend/
 .agent/
+api-gateway/node_modules
